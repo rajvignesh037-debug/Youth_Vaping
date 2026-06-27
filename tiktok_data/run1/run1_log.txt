@@ -1,0 +1,540 @@
+2026-05-20 22:14:29,394 - INFO - Scraping #teenvaping ...
+2026-05-20 22:14:33,757 - WARNING - Token 1 exhausted: Monthly usage hard limit exceeded
+2026-05-20 22:14:33,761 - INFO - Switched to token 2/20
+2026-05-20 22:14:35,484 - WARNING - Token 2 exhausted: Monthly usage hard limit exceeded
+2026-05-20 22:14:35,487 - INFO - Switched to token 3/20
+2026-05-20 22:14:37,325 - WARNING - Token 3 exhausted: Monthly usage hard limit exceeded
+2026-05-20 22:14:37,328 - INFO - Switched to token 4/20
+2026-05-20 22:14:40,649 - WARNING - Token 4 exhausted: Monthly usage hard limit exceeded
+2026-05-20 22:14:40,653 - INFO - Switched to token 5/20
+2026-05-20 22:14:42,084 - WARNING - Token 5 exhausted: Monthly usage hard limit exceeded
+2026-05-20 22:14:42,088 - INFO - Switched to token 6/20
+2026-05-20 22:14:44,471 - WARNING - Token 6 exhausted: Monthly usage hard limit exceeded
+2026-05-20 22:14:44,478 - INFO - Switched to token 7/20
+2026-05-20 22:14:46,075 - WARNING - Token 7 exhausted: Monthly usage hard limit exceeded
+2026-05-20 22:14:46,081 - INFO - Switched to token 8/20
+2026-05-20 22:14:49,102 - WARNING - Token 8 exhausted: Monthly usage hard limit exceeded
+2026-05-20 22:14:49,105 - INFO - Switched to token 9/20
+2026-05-20 22:19:51,756 - INFO - Fetched 80 post items from default dataset
+2026-05-20 22:25:44,678 - WARNING - Failed to fetch comments for video 7362533093279845665: 502 Server Error: Bad Gateway for url: https://api.apify.com/v2/datasets/hhgWuEGaidxFSNsTX/items?signature=MC4wLmZsZDBWdHNMTlpuNWVYRmFaQWIw
+2026-05-20 22:27:50,754 - INFO - Saved 80 posts, 790 comments
+2026-05-20 22:27:54,409 - INFO - Scraping #youthvaping ...
+2026-05-20 22:32:39,226 - INFO - Fetched 76 post items from default dataset
+2026-05-20 22:40:44,453 - INFO - Saved 130 posts, 1550 comments
+2026-05-20 22:40:48,153 - INFO - Scraping #highschoolvaping ...
+2026-05-20 22:40:50,129 - WARNING - Token 9 exhausted: Monthly usage hard limit exceeded
+2026-05-20 22:40:50,179 - INFO - Switched to token 10/20
+2026-05-20 22:45:52,585 - INFO - Fetched 80 post items from default dataset
+2026-05-20 22:51:16,914 - INFO - Saved 197 posts, 2350 comments
+2026-05-20 22:51:19,917 - INFO - Scraping #schoolvaping ...
+2026-05-20 22:56:40,030 - INFO - Fetched 80 post items from default dataset
+2026-05-20 23:01:45,009 - INFO - Saved 254 posts, 3150 comments
+2026-05-20 23:01:48,033 - INFO - Scraping #underagevaping ...
+2026-05-20 23:06:47,069 - INFO - Fetched 80 post items from default dataset
+2026-05-20 23:11:35,557 - INFO - Saved 308 posts, 3950 comments
+2026-05-20 23:11:38,533 - INFO - Scraping #juulteens ...
+2026-05-20 23:11:50,760 - INFO - Fetched 1 post items from default dataset
+2026-05-20 23:11:50,832 - INFO - Saved 309 posts, 3950 comments
+2026-05-20 23:11:53,948 - INFO - Scraping #teenaddiction ...
+2026-05-20 23:16:33,812 - INFO - Fetched 80 post items from default dataset
+2026-05-20 23:20:34,821 - INFO - Saved 385 posts, 4750 comments
+2026-05-20 23:20:38,625 - INFO - Scraping #kidsandvaping ...
+2026-05-20 23:20:50,529 - INFO - Fetched 1 post items from default dataset
+2026-05-20 23:20:50,571 - INFO - Saved 385 posts, 4750 comments
+2026-05-20 23:20:53,361 - INFO - Scraping #vaping ...
+2026-05-20 23:23:44,183 - INFO - Fetched 36 post items from default dataset
+2026-05-20 23:25:12,564 - INFO - Saved 410 posts, 5062 comments
+2026-05-20 23:25:15,314 - INFO - Scraping #vape ...
+2026-05-20 23:25:16,362 - WARNING - Token 10 exhausted: By launching this job you will exceed your remaining usage of $0.24691.  Please consider upgrading to a paid plan at https://console.apify.com/billing/subscription
+2026-05-20 23:25:16,368 - INFO - Switched to token 11/20
+2026-05-20 23:29:51,902 - INFO - Fetched 80 post items from default dataset
+2026-05-20 23:33:56,123 - INFO - Saved 460 posts, 5862 comments
+2026-05-20 23:33:59,613 - INFO - Scraping #ecig ...
+2026-05-20 23:38:48,760 - INFO - Fetched 80 post items from default dataset
+2026-05-20 23:42:57,597 - INFO - Saved 527 posts, 6662 comments
+2026-05-20 23:42:59,625 - INFO - Scraping #ecigarette ...
+2026-05-20 23:48:05,931 - INFO - Fetched 80 post items from default dataset
+2026-05-20 23:52:00,269 - INFO - Saved 580 posts, 7462 comments
+2026-05-20 23:52:03,417 - INFO - Scraping #ecigarettes ...
+2026-05-20 23:57:23,399 - INFO - Fetched 80 post items from default dataset
+2026-05-21 00:01:23,788 - INFO - Saved 624 posts, 8262 comments
+2026-05-21 00:01:26,740 - INFO - Scraping #vapenation ...
+2026-05-21 00:01:28,480 - WARNING - Token 11 exhausted: By launching this job you will exceed your remaining usage of $0.400439.  Please consider upgrading to a paid plan at https://console.apify.com/billing/subscription
+2026-05-21 00:01:28,484 - INFO - Switched to token 12/20
+2026-05-21 00:01:39,869 - INFO - Fetched 1 post items from default dataset
+2026-05-21 00:01:39,939 - INFO - Saved 624 posts, 8262 comments
+2026-05-21 00:01:43,325 - INFO - Scraping #vapecommunity ...
+2026-05-21 00:06:21,226 - INFO - Fetched 80 post items from default dataset
+2026-05-21 00:10:52,359 - INFO - Saved 683 posts, 9062 comments
+2026-05-21 00:10:55,668 - INFO - Scraping #vapetok ...
+2026-05-21 00:15:45,915 - INFO - Fetched 80 post items from default dataset
+2026-05-21 00:19:54,492 - INFO - Saved 727 posts, 9862 comments
+2026-05-21 00:19:57,034 - INFO - Scraping #vapersoftiktok ...
+2026-05-21 00:24:46,127 - INFO - Fetched 80 post items from default dataset
+2026-05-21 00:29:06,914 - INFO - Saved 776 posts, 10662 comments
+2026-05-21 00:29:10,859 - INFO - Scraping #vapelife ...
+2026-05-21 00:34:14,247 - INFO - Fetched 80 post items from default dataset
+2026-05-21 00:38:18,427 - INFO - Saved 824 posts, 11462 comments
+2026-05-21 00:38:21,115 - INFO - Scraping #vapedaily ...
+2026-05-21 00:41:31,178 - INFO - Fetched 41 post items from default dataset
+2026-05-21 00:43:18,148 - INFO - Saved 847 posts, 11872 comments
+2026-05-21 00:43:21,058 - INFO - Scraping #vapeworld ...
+2026-05-21 00:43:23,500 - WARNING - Token 12 exhausted: Monthly usage hard limit exceeded
+2026-05-21 00:43:23,503 - INFO - Switched to token 13/20
+2026-05-21 00:48:03,066 - INFO - Fetched 80 post items from default dataset
+2026-05-21 00:52:08,460 - INFO - Saved 908 posts, 12672 comments
+2026-05-21 00:52:12,201 - INFO - Scraping #vapegang ...
+2026-05-21 00:56:45,683 - INFO - Fetched 80 post items from default dataset
+2026-05-21 01:00:42,623 - INFO - Saved 960 posts, 13472 comments
+2026-05-21 01:00:45,145 - INFO - Scraping #vapefam ...
+2026-05-21 01:05:21,714 - INFO - Fetched 80 post items from default dataset
+2026-05-21 01:09:15,040 - INFO - Saved 1005 posts, 14272 comments
+2026-05-21 01:09:17,627 - INFO - Scraping #vapeculture ...
+2026-05-21 01:14:44,970 - INFO - Fetched 80 post items from default dataset
+2026-05-21 01:19:35,194 - INFO - Saved 1063 posts, 15072 comments
+2026-05-21 01:19:38,687 - INFO - Scraping #vapemod ...
+2026-05-21 01:23:41,827 - INFO - Fetched 67 post items from default dataset
+2026-05-21 01:27:35,890 - INFO - Saved 1101 posts, 15742 comments
+2026-05-21 01:27:38,185 - INFO - Scraping #vapetricks ...
+2026-05-21 01:27:39,679 - WARNING - Token 13 exhausted: Monthly usage hard limit exceeded
+2026-05-21 01:27:39,684 - INFO - Switched to token 14/20
+2026-05-21 01:30:00,563 - INFO - Fetched 19 post items from default dataset
+2026-05-21 01:30:42,444 - INFO - Saved 1115 posts, 15932 comments
+2026-05-21 01:30:45,809 - INFO - Scraping #cloudchasing ...
+2026-05-21 01:36:07,806 - INFO - Fetched 80 post items from default dataset
+2026-05-21 01:39:30,852 - INFO - Saved 1195 posts, 16732 comments
+2026-05-21 01:39:33,868 - INFO - Scraping #juul ...
+2026-05-21 01:44:25,932 - INFO - Fetched 80 post items from default dataset
+2026-05-21 01:49:54,221 - INFO - Saved 1273 posts, 17532 comments
+2026-05-21 01:49:56,911 - INFO - Scraping #juulpod ...
+2026-05-21 01:55:08,214 - INFO - Fetched 80 post items from default dataset
+2026-05-21 02:00:27,804 - INFO - Saved 1343 posts, 18332 comments
+2026-05-21 02:00:30,366 - INFO - Scraping #disposablevape ...
+2026-05-21 02:00:42,208 - INFO - Fetched 1 post items from default dataset
+2026-05-21 02:00:42,374 - INFO - Saved 1343 posts, 18332 comments
+2026-05-21 02:00:45,853 - INFO - Scraping #elfbar ...
+2026-05-21 02:05:14,865 - INFO - Fetched 80 post items from default dataset
+2026-05-21 02:06:09,174 - WARNING - Failed to fetch comments for video 7631543957025000725: 502 Server Error: Bad Gateway for url: https://api.apify.com/v2/datasets/rEXsjnw9v0r5Rev07/items?signature=MC4wLjFuM0NIcjRsSkdVNlV0bzM2RjJjUA
+2026-05-21 02:11:04,741 - INFO - Saved 1421 posts, 19122 comments
+2026-05-21 02:11:07,157 - INFO - Scraping #elfbarvape ...
+2026-05-21 02:16:03,217 - INFO - Fetched 80 post items from default dataset
+2026-05-21 02:22:07,829 - INFO - Saved 1464 posts, 19922 comments
+2026-05-21 02:22:10,954 - INFO - Scraping #geekbar ...
+2026-05-21 02:22:12,471 - WARNING - Token 14 exhausted: By launching this job you will exceed your remaining usage of $0.190442.  Please consider upgrading to a paid plan at https://console.apify.com/billing/subscription
+2026-05-21 02:22:12,474 - INFO - Switched to token 15/20
+2026-05-21 02:27:03,054 - INFO - Fetched 80 post items from default dataset
+2026-05-21 02:33:46,764 - INFO - Saved 1542 posts, 20722 comments
+2026-05-21 02:33:50,520 - INFO - Scraping #hydevape ...
+2026-05-21 02:38:41,353 - INFO - Fetched 80 post items from default dataset
+2026-05-21 02:45:36,632 - INFO - Saved 1595 posts, 21522 comments
+2026-05-21 02:45:38,728 - INFO - Scraping #lostmary ...
+2026-05-21 02:50:47,500 - INFO - Fetched 80 post items from default dataset
+2026-05-21 02:57:59,748 - INFO - Saved 1675 posts, 22322 comments
+2026-05-21 02:58:01,914 - INFO - Scraping #nicotine ...
+2026-05-21 03:02:32,866 - INFO - Fetched 80 post items from default dataset
+2026-05-21 03:10:47,880 - INFO - Saved 1742 posts, 23122 comments
+2026-05-21 03:10:51,538 - INFO - Scraping #nicotineaddiction ...
+2026-05-21 03:13:31,860 - INFO - Fetched 35 post items from default dataset
+2026-05-21 03:16:03,685 - INFO - Saved 1771 posts, 23472 comments
+2026-05-21 03:16:06,981 - INFO - Scraping #nicotinesalt ...
+2026-05-21 03:16:08,203 - WARNING - Token 15 exhausted: By launching this job you will exceed your remaining usage of $0.485317.  Please consider upgrading to a paid plan at https://console.apify.com/billing/subscription
+2026-05-21 03:16:08,207 - INFO - Switched to token 16/20
+2026-05-21 03:20:46,776 - INFO - Fetched 80 post items from default dataset
+2026-05-21 03:26:45,380 - INFO - Saved 1845 posts, 24272 comments
+2026-05-21 03:26:49,036 - INFO - Scraping #saltnic ...
+2026-05-21 03:31:42,152 - INFO - Fetched 80 post items from default dataset
+2026-05-21 03:38:11,496 - INFO - Saved 1908 posts, 25072 comments
+2026-05-21 03:38:14,893 - INFO - Scraping #podvape ...
+2026-05-21 03:38:28,563 - INFO - Fetched 1 post items from default dataset
+2026-05-21 03:38:28,761 - INFO - Saved 1908 posts, 25072 comments
+2026-05-21 03:38:32,196 - INFO - Scraping #antivaping ...
+2026-05-21 03:43:03,207 - INFO - Fetched 80 post items from default dataset
+2026-05-21 03:50:17,019 - INFO - Saved 1970 posts, 25872 comments
+2026-05-21 03:50:20,442 - INFO - Scraping #vapingkills ...
+2026-05-21 03:54:15,807 - INFO - Fetched 80 post items from default dataset
+2026-05-21 04:01:21,467 - INFO - Saved 2024 posts, 26672 comments
+2026-05-21 04:01:24,465 - INFO - Scraping #novaping ...
+2026-05-21 04:06:29,039 - INFO - Fetched 80 post items from default dataset
+2026-05-21 04:12:33,438 - INFO - Saved 2088 posts, 27472 comments
+2026-05-21 04:12:37,202 - INFO - Scraping #quitvaping ...
+2026-05-21 04:12:38,671 - WARNING - Token 16 exhausted: By launching this job you will exceed your remaining usage of $0.174953.  Please consider upgrading to a paid plan at https://console.apify.com/billing/subscription
+2026-05-21 04:12:38,675 - INFO - Switched to token 17/20
+2026-05-21 04:16:57,607 - INFO - Fetched 80 post items from default dataset
+2026-05-21 04:25:09,741 - INFO - Saved 2142 posts, 28272 comments
+2026-05-21 04:25:13,354 - INFO - Scraping #stopvaping ...
+2026-05-21 04:29:35,480 - INFO - Fetched 80 post items from default dataset
+2026-05-21 04:37:21,332 - INFO - Saved 2181 posts, 29072 comments
+2026-05-21 04:37:23,500 - INFO - Scraping #vapingawareness ...
+2026-05-21 04:41:37,755 - INFO - Fetched 80 post items from default dataset
+2026-05-21 04:48:27,064 - INFO - Saved 2219 posts, 29872 comments
+2026-05-21 04:48:29,571 - INFO - Scraping #vapingdangers ...
+2026-05-21 04:52:38,258 - INFO - Fetched 80 post items from default dataset
+2026-05-21 05:00:11,427 - INFO - Saved 2249 posts, 30672 comments
+2026-05-21 05:00:13,678 - INFO - Scraping #vapingharms ...
+2026-05-21 05:00:16,029 - WARNING - Token 17 exhausted: By launching this job you will exceed your remaining usage of $0.449763.  Please consider upgrading to a paid plan at https://console.apify.com/billing/subscription
+2026-05-21 05:00:16,032 - INFO - Switched to token 18/20
+2026-05-21 05:04:32,260 - INFO - Fetched 80 post items from default dataset
+2026-05-21 05:11:33,732 - INFO - Saved 2265 posts, 31472 comments
+2026-05-21 05:11:37,031 - INFO - Scraping #quitsmoking ...
+2026-05-21 05:15:51,025 - INFO - Fetched 80 post items from default dataset
+2026-05-21 05:23:12,955 - INFO - Saved 2332 posts, 32272 comments
+2026-05-21 05:23:16,514 - INFO - Scraping #smokefree ...
+2026-05-21 05:27:48,205 - INFO - Fetched 80 post items from default dataset
+2026-05-21 05:33:32,515 - INFO - Saved 2408 posts, 33072 comments
+2026-05-21 05:33:36,086 - INFO - Scraping #tobaccofree ...
+2026-05-21 05:39:09,596 - INFO - Fetched 80 post items from default dataset
+2026-05-21 05:44:45,626 - INFO - Saved 2481 posts, 33872 comments
+2026-05-21 05:44:49,083 - INFO - Scraping #lunghealth ...
+2026-05-21 05:48:29,923 - INFO - Fetched 63 post items from default dataset
+2026-05-21 05:53:31,380 - INFO - Saved 2539 posts, 34502 comments
+2026-05-21 05:53:34,456 - INFO - Scraping #teenhealth ...
+2026-05-21 05:53:37,146 - WARNING - Token 18 exhausted: Monthly usage hard limit exceeded
+2026-05-21 05:53:37,151 - INFO - Switched to token 19/20
+2026-05-21 05:58:31,581 - INFO - Fetched 80 post items from default dataset
+2026-05-21 06:04:25,113 - INFO - Saved 2618 posts, 35302 comments
+2026-05-21 06:04:28,300 - INFO - Scraping #youthhealth ...
+2026-05-21 06:09:43,168 - INFO - Fetched 80 post items from default dataset
+2026-05-21 06:13:32,625 - INFO - Saved 2694 posts, 36102 comments
+2026-05-21 06:13:36,293 - INFO - Scraping #drugawareness ...
+2026-05-21 06:17:58,259 - INFO - Fetched 80 post items from default dataset
+2026-05-21 06:21:44,694 - INFO - Saved 2770 posts, 36902 comments
+2026-05-21 06:21:46,837 - INFO - Scraping #substanceabuse ...
+2026-05-21 06:26:34,123 - INFO - Fetched 80 post items from default dataset
+2026-05-21 06:29:51,766 - INFO - Saved 2842 posts, 37702 comments
+2026-05-21 06:29:54,027 - INFO - Scraping #addictionrecovery ...
+2026-05-21 06:34:15,465 - INFO - Fetched 80 post items from default dataset
+2026-05-21 06:38:16,582 - INFO - Saved 2918 posts, 38502 comments
+2026-05-21 06:38:19,373 - INFO - Scraping #vapingfacts ...
+2026-05-21 06:38:21,878 - WARNING - Token 19 exhausted: By launching this job you will exceed your remaining usage of $0.253765.  Please consider upgrading to a paid plan at https://console.apify.com/billing/subscription
+2026-05-21 06:38:21,881 - INFO - Switched to token 20/20
+2026-05-21 06:42:24,699 - INFO - Fetched 80 post items from default dataset
+2026-05-21 06:46:14,526 - INFO - Saved 2951 posts, 39302 comments
+2026-05-21 06:46:17,003 - INFO - Scraping #vapingmyths ...
+2026-05-21 06:50:31,636 - INFO - Fetched 80 post items from default dataset
+2026-05-21 06:53:55,950 - INFO - Saved 3005 posts, 40102 comments
+2026-05-21 06:53:58,109 - INFO - Scraping #isvapingsafe ...
+2026-05-21 06:57:39,508 - INFO - Fetched 80 post items from default dataset
+2026-05-21 07:01:31,380 - INFO - Saved 3033 posts, 40902 comments
+2026-05-21 07:01:34,862 - INFO - Scraping #vapingsideeffects ...
+2026-05-21 07:05:35,301 - INFO - Fetched 80 post items from default dataset
+2026-05-21 07:09:19,271 - INFO - Saved 3054 posts, 41702 comments
+2026-05-21 07:09:21,859 - INFO - Scraping #vapingresearch ...
+2026-05-21 07:12:06,948 - INFO - Fetched 49 post items from default dataset
+2026-05-21 07:14:10,807 - INFO - Saved 3077 posts, 42192 comments
+2026-05-21 07:14:13,737 - INFO - Run complete!
+2026-05-21 10:34:32,915 - INFO - Total unique hashtags: 61
+2026-05-21 10:34:32,916 - INFO - TikTok Run 1  - Full Collection Started
+2026-05-21 10:34:32,917 - INFO - Total hashtags        : 61
+2026-05-21 10:34:32,917 - INFO - Max posts per hashtag : 80
+2026-05-21 10:34:32,918 - INFO - Max comments per post : 10
+2026-05-21 10:34:32,919 - INFO - Target total          : ~5,000 posts
+2026-05-21 10:34:32,925 - INFO - Already scraped : 0
+2026-05-21 10:34:32,926 - INFO - Remaining       : 61
+2026-05-21 10:34:32,927 - INFO - Scraping #teenvaping ...
+2026-05-21 10:39:43,754 - INFO - Fetched 80 post items from default dataset
+2026-05-21 10:44:15,702 - INFO - Collected 80 posts, 800 comments from #teenvaping
+2026-05-21 10:44:15,939 - INFO - Saved 80 posts, 800 comments
+2026-05-21 10:44:19,066 - INFO - Scraping #youthvaping ...
+2026-05-21 10:48:59,962 - INFO - Fetched 80 post items from default dataset
+2026-05-21 10:53:45,258 - INFO - Collected 80 posts, 800 comments from #youthvaping
+2026-05-21 10:53:45,404 - INFO - Saved 136 posts, 1600 comments
+2026-05-21 10:53:48,940 - INFO - Scraping #highschoolvaping ...
+2026-05-21 10:58:23,946 - INFO - Fetched 80 post items from default dataset
+2026-05-21 11:02:30,368 - INFO - Collected 80 posts, 800 comments from #highschoolvaping
+2026-05-21 11:02:30,409 - INFO - Saved 204 posts, 2400 comments
+2026-05-21 11:02:33,708 - INFO - Scraping #schoolvaping ...
+2026-05-21 11:07:22,049 - INFO - Fetched 80 post items from default dataset
+2026-05-21 11:12:09,688 - INFO - Collected 80 posts, 800 comments from #schoolvaping
+2026-05-21 11:12:09,766 - INFO - Saved 253 posts, 3200 comments
+2026-05-21 11:12:13,602 - INFO - Scraping #underagevaping ...
+2026-05-21 11:15:21,467 - INFO - Fetched 52 post items from default dataset
+2026-05-21 11:18:03,024 - INFO - Collected 52 posts, 520 comments from #underagevaping
+2026-05-21 11:18:03,147 - INFO - Saved 290 posts, 3720 comments
+2026-05-21 11:18:06,792 - INFO - Scraping #juulteens ...
+2026-05-21 11:18:08,831 - WARNING - Token 1 exhausted: Monthly usage hard limit exceeded
+2026-05-21 11:18:08,840 - INFO - Switched to token 2/15
+2026-05-21 11:18:10,125 - WARNING - Token 2 exhausted: Monthly usage hard limit exceeded
+2026-05-21 11:18:10,131 - INFO - Switched to token 3/15
+2026-05-21 11:18:26,204 - INFO - Fetched 1 post items from default dataset
+2026-05-21 11:18:26,207 - INFO - Collected 1 posts, 0 comments from #juulteens
+2026-05-21 11:18:26,313 - INFO - Saved 291 posts, 3720 comments
+2026-05-21 11:18:28,548 - INFO - Scraping #teenaddiction ...
+2026-05-21 11:23:52,505 - INFO - Fetched 80 post items from default dataset
+2026-05-21 11:28:37,513 - INFO - Collected 80 posts, 800 comments from #teenaddiction
+2026-05-21 11:28:37,624 - INFO - Saved 369 posts, 4520 comments
+2026-05-21 11:28:41,611 - INFO - Scraping #kidsandvaping ...
+2026-05-21 11:28:57,439 - INFO - Fetched 1 post items from default dataset
+2026-05-21 11:28:57,443 - INFO - Collected 1 posts, 0 comments from #kidsandvaping
+2026-05-21 11:28:57,574 - INFO - Saved 369 posts, 4520 comments
+2026-05-21 11:29:01,355 - INFO - Scraping #vaping ...
+2026-05-21 11:33:46,683 - INFO - Fetched 80 post items from default dataset
+2026-05-21 11:38:01,899 - INFO - Collected 80 posts, 800 comments from #vaping
+2026-05-21 11:38:02,017 - INFO - Saved 431 posts, 5320 comments
+2026-05-21 11:38:04,610 - INFO - Scraping #vape ...
+2026-05-21 11:43:07,321 - INFO - Fetched 80 post items from default dataset
+2026-05-21 11:47:58,793 - INFO - Collected 80 posts, 800 comments from #vape
+2026-05-21 11:47:58,936 - INFO - Saved 481 posts, 6120 comments
+2026-05-21 11:48:02,494 - INFO - Scraping #ecig ...
+2026-05-21 11:52:56,147 - INFO - Fetched 80 post items from default dataset
+2026-05-21 11:57:51,731 - INFO - Collected 80 posts, 800 comments from #ecig
+2026-05-21 11:57:51,874 - INFO - Saved 548 posts, 6920 comments
+2026-05-21 11:57:54,812 - INFO - Scraping #ecigarette ...
+2026-05-21 11:58:00,341 - WARNING - Token 3 exhausted: By launching this job you will exceed your remaining usage of $0.478194.  Please consider upgrading to a paid plan at https://console.apify.com/billing/subscription
+2026-05-21 11:58:00,348 - INFO - Switched to token 4/15
+2026-05-21 12:03:31,286 - INFO - Fetched 80 post items from default dataset
+2026-05-21 12:06:47,303 - WARNING - Failed to fetch comments for video 7306596479337024801: HTTPSConnectionPool(host='api.apify.com', port=443): Read timed out.
+2026-05-21 12:06:47,309 - WARNING - Failed to fetch comments for video 6938896455746718981: HTTPSConnectionPool(host='api.apify.com', port=443): Max retries exceeded with url: /v2/datasets/ZO32X3EFfAYbT4n1Z/items?signature=MC4wLjF1bEV5Rkw4aXJZQW92bnlJWW8ycA (Caused by NameResolutionError("HTTPSConnection(host='api.apify.com', port=443): Failed to resolve 'api.apify.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-21 12:06:47,313 - WARNING - Failed to fetch comments for video 7639832369951722774: HTTPSConnectionPool(host='api.apify.com', port=443): Max retries exceeded with url: /v2/datasets/ZO32X3EFfAYbT4n1Z/items?signature=MC4wLjF1bEV5Rkw4aXJZQW92bnlJWW8ycA (Caused by NameResolutionError("HTTPSConnection(host='api.apify.com', port=443): Failed to resolve 'api.apify.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-21 12:06:47,316 - WARNING - Failed to fetch comments for video 7629587369858993424: HTTPSConnectionPool(host='api.apify.com', port=443): Max retries exceeded with url: /v2/datasets/ZO32X3EFfAYbT4n1Z/items?signature=MC4wLjF1bEV5Rkw4aXJZQW92bnlJWW8ycA (Caused by NameResolutionError("HTTPSConnection(host='api.apify.com', port=443): Failed to resolve 'api.apify.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-21 12:06:47,322 - WARNING - Failed to fetch comments for video 7191618857788886277: HTTPSConnectionPool(host='api.apify.com', port=443): Max retries exceeded with url: /v2/datasets/ZO32X3EFfAYbT4n1Z/items?signature=MC4wLjF1bEV5Rkw4aXJZQW92bnlJWW8ycA (Caused by NameResolutionError("HTTPSConnection(host='api.apify.com', port=443): Failed to resolve 'api.apify.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-21 12:06:47,325 - WARNING - Failed to fetch comments for video 7595516350810819853: HTTPSConnectionPool(host='api.apify.com', port=443): Max retries exceeded with url: /v2/datasets/ZO32X3EFfAYbT4n1Z/items?signature=MC4wLjF1bEV5Rkw4aXJZQW92bnlJWW8ycA (Caused by NameResolutionError("HTTPSConnection(host='api.apify.com', port=443): Failed to resolve 'api.apify.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-21 12:06:47,336 - WARNING - Failed to fetch comments for video 7637089748850576658: HTTPSConnectionPool(host='api.apify.com', port=443): Max retries exceeded with url: /v2/datasets/ZO32X3EFfAYbT4n1Z/items?signature=MC4wLjF1bEV5Rkw4aXJZQW92bnlJWW8ycA (Caused by NameResolutionError("HTTPSConnection(host='api.apify.com', port=443): Failed to resolve 'api.apify.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-21 12:06:47,345 - WARNING - Failed to fetch comments for video 7506213267937742110: HTTPSConnectionPool(host='api.apify.com', port=443): Max retries exceeded with url: /v2/datasets/ZO32X3EFfAYbT4n1Z/items?signature=MC4wLjF1bEV5Rkw4aXJZQW92bnlJWW8ycA (Caused by NameResolutionError("HTTPSConnection(host='api.apify.com', port=443): Failed to resolve 'api.apify.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-21 12:06:47,354 - WARNING - Failed to fetch comments for video 7639503844795256077: HTTPSConnectionPool(host='api.apify.com', port=443): Max retries exceeded with url: /v2/datasets/ZO32X3EFfAYbT4n1Z/items?signature=MC4wLjF1bEV5Rkw4aXJZQW92bnlJWW8ycA (Caused by NameResolutionError("HTTPSConnection(host='api.apify.com', port=443): Failed to resolve 'api.apify.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-21 12:06:47,360 - WARNING - Failed to fetch comments for video 7357258772294683935: HTTPSConnectionPool(host='api.apify.com', port=443): Max retries exceeded with url: /v2/datasets/ZO32X3EFfAYbT4n1Z/items?signature=MC4wLjF1bEV5Rkw4aXJZQW92bnlJWW8ycA (Caused by NameResolutionError("HTTPSConnection(host='api.apify.com', port=443): Failed to resolve 'api.apify.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-21 12:06:47,364 - WARNING - Failed to fetch comments for video 7625717089730399502: HTTPSConnectionPool(host='api.apify.com', port=443): Max retries exceeded with url: /v2/datasets/ZO32X3EFfAYbT4n1Z/items?signature=MC4wLjF1bEV5Rkw4aXJZQW92bnlJWW8ycA (Caused by NameResolutionError("HTTPSConnection(host='api.apify.com', port=443): Failed to resolve 'api.apify.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-21 12:06:47,369 - WARNING - Failed to fetch comments for video 7489532414746807598: HTTPSConnectionPool(host='api.apify.com', port=443): Max retries exceeded with url: /v2/datasets/ZO32X3EFfAYbT4n1Z/items?signature=MC4wLjF1bEV5Rkw4aXJZQW92bnlJWW8ycA (Caused by NameResolutionError("HTTPSConnection(host='api.apify.com', port=443): Failed to resolve 'api.apify.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-21 12:06:47,373 - WARNING - Failed to fetch comments for video 7579343315510840598: HTTPSConnectionPool(host='api.apify.com', port=443): Max retries exceeded with url: /v2/datasets/ZO32X3EFfAYbT4n1Z/items?signature=MC4wLjF1bEV5Rkw4aXJZQW92bnlJWW8ycA (Caused by NameResolutionError("HTTPSConnection(host='api.apify.com', port=443): Failed to resolve 'api.apify.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-21 12:06:47,383 - WARNING - Failed to fetch comments for video 7630011094597143841: HTTPSConnectionPool(host='api.apify.com', port=443): Max retries exceeded with url: /v2/datasets/ZO32X3EFfAYbT4n1Z/items?signature=MC4wLjF1bEV5Rkw4aXJZQW92bnlJWW8ycA (Caused by NameResolutionError("HTTPSConnection(host='api.apify.com', port=443): Failed to resolve 'api.apify.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-21 12:06:47,400 - WARNING - Failed to fetch comments for video 7608811021792267550: HTTPSConnectionPool(host='api.apify.com', port=443): Max retries exceeded with url: /v2/datasets/ZO32X3EFfAYbT4n1Z/items?signature=MC4wLjF1bEV5Rkw4aXJZQW92bnlJWW8ycA (Caused by NameResolutionError("HTTPSConnection(host='api.apify.com', port=443): Failed to resolve 'api.apify.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-21 12:06:47,411 - WARNING - Failed to fetch comments for video 7635395054470794510: HTTPSConnectionPool(host='api.apify.com', port=443): Max retries exceeded with url: /v2/datasets/ZO32X3EFfAYbT4n1Z/items?signature=MC4wLjF1bEV5Rkw4aXJZQW92bnlJWW8ycA (Caused by NameResolutionError("HTTPSConnection(host='api.apify.com', port=443): Failed to resolve 'api.apify.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-21 12:06:47,415 - WARNING - Failed to fetch comments for video 7447756726620687659: HTTPSConnectionPool(host='api.apify.com', port=443): Max retries exceeded with url: /v2/datasets/ZO32X3EFfAYbT4n1Z/items?signature=MC4wLjF1bEV5Rkw4aXJZQW92bnlJWW8ycA (Caused by NameResolutionError("HTTPSConnection(host='api.apify.com', port=443): Failed to resolve 'api.apify.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-21 12:06:47,418 - WARNING - Failed to fetch comments for video 7585830891952327950: HTTPSConnectionPool(host='api.apify.com', port=443): Max retries exceeded with url: /v2/datasets/ZO32X3EFfAYbT4n1Z/items?signature=MC4wLjF1bEV5Rkw4aXJZQW92bnlJWW8ycA (Caused by NameResolutionError("HTTPSConnection(host='api.apify.com', port=443): Failed to resolve 'api.apify.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-21 12:06:47,422 - WARNING - Failed to fetch comments for video 7562189098081946902: HTTPSConnectionPool(host='api.apify.com', port=443): Max retries exceeded with url: /v2/datasets/ZO32X3EFfAYbT4n1Z/items?signature=MC4wLjF1bEV5Rkw4aXJZQW92bnlJWW8ycA (Caused by NameResolutionError("HTTPSConnection(host='api.apify.com', port=443): Failed to resolve 'api.apify.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-21 12:06:47,425 - WARNING - Failed to fetch comments for video 7625574911498587422: HTTPSConnectionPool(host='api.apify.com', port=443): Max retries exceeded with url: /v2/datasets/ZO32X3EFfAYbT4n1Z/items?signature=MC4wLjF1bEV5Rkw4aXJZQW92bnlJWW8ycA (Caused by NameResolutionError("HTTPSConnection(host='api.apify.com', port=443): Failed to resolve 'api.apify.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-21 12:06:47,443 - WARNING - Failed to fetch comments for video 7623185087730879775: HTTPSConnectionPool(host='api.apify.com', port=443): Max retries exceeded with url: /v2/datasets/ZO32X3EFfAYbT4n1Z/items?signature=MC4wLjF1bEV5Rkw4aXJZQW92bnlJWW8ycA (Caused by NameResolutionError("HTTPSConnection(host='api.apify.com', port=443): Failed to resolve 'api.apify.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-21 12:06:47,466 - WARNING - Failed to fetch comments for video 7613009821859597598: HTTPSConnectionPool(host='api.apify.com', port=443): Max retries exceeded with url: /v2/datasets/ZO32X3EFfAYbT4n1Z/items?signature=MC4wLjF1bEV5Rkw4aXJZQW92bnlJWW8ycA (Caused by NameResolutionError("HTTPSConnection(host='api.apify.com', port=443): Failed to resolve 'api.apify.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-21 12:06:47,496 - WARNING - Failed to fetch comments for video 7463407655952977160: HTTPSConnectionPool(host='api.apify.com', port=443): Max retries exceeded with url: /v2/datasets/ZO32X3EFfAYbT4n1Z/items?signature=MC4wLjF1bEV5Rkw4aXJZQW92bnlJWW8ycA (Caused by NameResolutionError("HTTPSConnection(host='api.apify.com', port=443): Failed to resolve 'api.apify.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-21 12:06:47,503 - WARNING - Failed to fetch comments for video 7602322740900547862: HTTPSConnectionPool(host='api.apify.com', port=443): Max retries exceeded with url: /v2/datasets/ZO32X3EFfAYbT4n1Z/items?signature=MC4wLjF1bEV5Rkw4aXJZQW92bnlJWW8ycA (Caused by NameResolutionError("HTTPSConnection(host='api.apify.com', port=443): Failed to resolve 'api.apify.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-21 12:06:47,508 - WARNING - Failed to fetch comments for video 7528959026114153758: HTTPSConnectionPool(host='api.apify.com', port=443): Max retries exceeded with url: /v2/datasets/ZO32X3EFfAYbT4n1Z/items?signature=MC4wLjF1bEV5Rkw4aXJZQW92bnlJWW8ycA (Caused by NameResolutionError("HTTPSConnection(host='api.apify.com', port=443): Failed to resolve 'api.apify.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-21 12:06:47,518 - WARNING - Failed to fetch comments for video 7526226772413697298: HTTPSConnectionPool(host='api.apify.com', port=443): Max retries exceeded with url: /v2/datasets/ZO32X3EFfAYbT4n1Z/items?signature=MC4wLjF1bEV5Rkw4aXJZQW92bnlJWW8ycA (Caused by NameResolutionError("HTTPSConnection(host='api.apify.com', port=443): Failed to resolve 'api.apify.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-21 12:06:47,546 - WARNING - Failed to fetch comments for video 7621234430979345697: HTTPSConnectionPool(host='api.apify.com', port=443): Max retries exceeded with url: /v2/datasets/ZO32X3EFfAYbT4n1Z/items?signature=MC4wLjF1bEV5Rkw4aXJZQW92bnlJWW8ycA (Caused by NameResolutionError("HTTPSConnection(host='api.apify.com', port=443): Failed to resolve 'api.apify.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-21 12:06:47,554 - WARNING - Failed to fetch comments for video 7578185706393046294: HTTPSConnectionPool(host='api.apify.com', port=443): Max retries exceeded with url: /v2/datasets/ZO32X3EFfAYbT4n1Z/items?signature=MC4wLjF1bEV5Rkw4aXJZQW92bnlJWW8ycA (Caused by NameResolutionError("HTTPSConnection(host='api.apify.com', port=443): Failed to resolve 'api.apify.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-21 12:06:47,584 - WARNING - Failed to fetch comments for video 7244463689523301659: HTTPSConnectionPool(host='api.apify.com', port=443): Max retries exceeded with url: /v2/datasets/ZO32X3EFfAYbT4n1Z/items?signature=MC4wLjF1bEV5Rkw4aXJZQW92bnlJWW8ycA (Caused by NameResolutionError("HTTPSConnection(host='api.apify.com', port=443): Failed to resolve 'api.apify.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-21 12:06:47,591 - WARNING - Failed to fetch comments for video 7642019550086614305: HTTPSConnectionPool(host='api.apify.com', port=443): Max retries exceeded with url: /v2/datasets/ZO32X3EFfAYbT4n1Z/items?signature=MC4wLjF1bEV5Rkw4aXJZQW92bnlJWW8ycA (Caused by NameResolutionError("HTTPSConnection(host='api.apify.com', port=443): Failed to resolve 'api.apify.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-21 12:06:47,612 - WARNING - Failed to fetch comments for video 7444132781795347734: HTTPSConnectionPool(host='api.apify.com', port=443): Max retries exceeded with url: /v2/datasets/ZO32X3EFfAYbT4n1Z/items?signature=MC4wLjF1bEV5Rkw4aXJZQW92bnlJWW8ycA (Caused by NameResolutionError("HTTPSConnection(host='api.apify.com', port=443): Failed to resolve 'api.apify.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-21 12:06:47,624 - WARNING - Failed to fetch comments for video 7164479654219222277: HTTPSConnectionPool(host='api.apify.com', port=443): Max retries exceeded with url: /v2/datasets/ZO32X3EFfAYbT4n1Z/items?signature=MC4wLjF1bEV5Rkw4aXJZQW92bnlJWW8ycA (Caused by NameResolutionError("HTTPSConnection(host='api.apify.com', port=443): Failed to resolve 'api.apify.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-21 12:06:47,628 - WARNING - Failed to fetch comments for video 7162984944212479238: HTTPSConnectionPool(host='api.apify.com', port=443): Max retries exceeded with url: /v2/datasets/ZO32X3EFfAYbT4n1Z/items?signature=MC4wLjF1bEV5Rkw4aXJZQW92bnlJWW8ycA (Caused by NameResolutionError("HTTPSConnection(host='api.apify.com', port=443): Failed to resolve 'api.apify.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-21 12:06:47,632 - WARNING - Failed to fetch comments for video 7456078009997528342: HTTPSConnectionPool(host='api.apify.com', port=443): Max retries exceeded with url: /v2/datasets/ZO32X3EFfAYbT4n1Z/items?signature=MC4wLjF1bEV5Rkw4aXJZQW92bnlJWW8ycA (Caused by NameResolutionError("HTTPSConnection(host='api.apify.com', port=443): Failed to resolve 'api.apify.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-21 12:06:47,642 - WARNING - Failed to fetch comments for video 7593810425255398658: HTTPSConnectionPool(host='api.apify.com', port=443): Max retries exceeded with url: /v2/datasets/ZO32X3EFfAYbT4n1Z/items?signature=MC4wLjF1bEV5Rkw4aXJZQW92bnlJWW8ycA (Caused by NameResolutionError("HTTPSConnection(host='api.apify.com', port=443): Failed to resolve 'api.apify.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-21 12:06:47,663 - WARNING - Failed to fetch comments for video 7603799855483374870: HTTPSConnectionPool(host='api.apify.com', port=443): Max retries exceeded with url: /v2/datasets/ZO32X3EFfAYbT4n1Z/items?signature=MC4wLjF1bEV5Rkw4aXJZQW92bnlJWW8ycA (Caused by NameResolutionError("HTTPSConnection(host='api.apify.com', port=443): Failed to resolve 'api.apify.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-21 12:06:47,667 - WARNING - Failed to fetch comments for video 7452422388563660054: HTTPSConnectionPool(host='api.apify.com', port=443): Max retries exceeded with url: /v2/datasets/ZO32X3EFfAYbT4n1Z/items?signature=MC4wLjF1bEV5Rkw4aXJZQW92bnlJWW8ycA (Caused by NameResolutionError("HTTPSConnection(host='api.apify.com', port=443): Failed to resolve 'api.apify.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-21 12:06:47,685 - WARNING - Failed to fetch comments for video 7614007078562139422: HTTPSConnectionPool(host='api.apify.com', port=443): Max retries exceeded with url: /v2/datasets/ZO32X3EFfAYbT4n1Z/items?signature=MC4wLjF1bEV5Rkw4aXJZQW92bnlJWW8ycA (Caused by NameResolutionError("HTTPSConnection(host='api.apify.com', port=443): Failed to resolve 'api.apify.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-21 12:06:47,704 - WARNING - Failed to fetch comments for video 7457419549013544214: HTTPSConnectionPool(host='api.apify.com', port=443): Max retries exceeded with url: /v2/datasets/ZO32X3EFfAYbT4n1Z/items?signature=MC4wLjF1bEV5Rkw4aXJZQW92bnlJWW8ycA (Caused by NameResolutionError("HTTPSConnection(host='api.apify.com', port=443): Failed to resolve 'api.apify.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-21 12:06:47,708 - WARNING - Failed to fetch comments for video 7126532206440287494: HTTPSConnectionPool(host='api.apify.com', port=443): Max retries exceeded with url: /v2/datasets/ZO32X3EFfAYbT4n1Z/items?signature=MC4wLjF1bEV5Rkw4aXJZQW92bnlJWW8ycA (Caused by NameResolutionError("HTTPSConnection(host='api.apify.com', port=443): Failed to resolve 'api.apify.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-21 12:06:47,745 - WARNING - Failed to fetch comments for video 7641515551017143570: HTTPSConnectionPool(host='api.apify.com', port=443): Max retries exceeded with url: /v2/datasets/ZO32X3EFfAYbT4n1Z/items?signature=MC4wLjF1bEV5Rkw4aXJZQW92bnlJWW8ycA (Caused by NameResolutionError("HTTPSConnection(host='api.apify.com', port=443): Failed to resolve 'api.apify.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-21 12:06:47,749 - WARNING - Failed to fetch comments for video 7239015254036843803: HTTPSConnectionPool(host='api.apify.com', port=443): Max retries exceeded with url: /v2/datasets/ZO32X3EFfAYbT4n1Z/items?signature=MC4wLjF1bEV5Rkw4aXJZQW92bnlJWW8ycA (Caused by NameResolutionError("HTTPSConnection(host='api.apify.com', port=443): Failed to resolve 'api.apify.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-21 12:06:47,753 - WARNING - Failed to fetch comments for video 7594366589911289110: HTTPSConnectionPool(host='api.apify.com', port=443): Max retries exceeded with url: /v2/datasets/ZO32X3EFfAYbT4n1Z/items?signature=MC4wLjF1bEV5Rkw4aXJZQW92bnlJWW8ycA (Caused by NameResolutionError("HTTPSConnection(host='api.apify.com', port=443): Failed to resolve 'api.apify.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-21 12:06:47,757 - WARNING - Failed to fetch comments for video 7225365592734240027: HTTPSConnectionPool(host='api.apify.com', port=443): Max retries exceeded with url: /v2/datasets/ZO32X3EFfAYbT4n1Z/items?signature=MC4wLjF1bEV5Rkw4aXJZQW92bnlJWW8ycA (Caused by NameResolutionError("HTTPSConnection(host='api.apify.com', port=443): Failed to resolve 'api.apify.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-21 12:06:47,788 - WARNING - Failed to fetch comments for video 7377363988293684512: HTTPSConnectionPool(host='api.apify.com', port=443): Max retries exceeded with url: /v2/datasets/ZO32X3EFfAYbT4n1Z/items?signature=MC4wLjF1bEV5Rkw4aXJZQW92bnlJWW8ycA (Caused by NameResolutionError("HTTPSConnection(host='api.apify.com', port=443): Failed to resolve 'api.apify.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-21 12:06:47,799 - INFO - Collected 80 posts, 350 comments from #ecigarette
+2026-05-21 12:06:47,975 - INFO - Saved 601 posts, 7270 comments
+2026-05-21 12:06:51,733 - INFO - Scraping #ecigarettes ...
+2026-05-21 12:15:45,385 - WARNING - Token 4 exhausted: Request timeout (360000 ms) exceeded.
+2026-05-21 12:15:45,401 - INFO - Switched to token 5/15
+2026-05-21 12:15:50,071 - WARNING - Token 5 exhausted: Monthly usage hard limit exceeded
+2026-05-21 12:15:50,076 - INFO - Switched to token 6/15
+2026-05-21 12:15:52,022 - WARNING - Token 6 exhausted: Monthly usage hard limit exceeded
+2026-05-21 12:15:52,029 - INFO - Switched to token 7/15
+2026-05-21 12:15:53,393 - WARNING - Token 7 exhausted: By launching this job you will exceed your remaining usage of $0.478194.  Please consider upgrading to a paid plan at https://console.apify.com/billing/subscription
+2026-05-21 12:15:53,400 - INFO - Switched to token 8/15
+2026-05-21 12:20:11,619 - INFO - Fetched 80 post items from default dataset
+2026-05-21 12:25:22,722 - INFO - Collected 80 posts, 800 comments from #ecigarettes
+2026-05-21 12:25:22,925 - INFO - Saved 634 posts, 8070 comments
+2026-05-21 12:25:25,955 - INFO - Scraping #vapenation ...
+2026-05-21 12:25:38,657 - INFO - Fetched 1 post items from default dataset
+2026-05-21 12:25:38,661 - INFO - Collected 1 posts, 0 comments from #vapenation
+2026-05-21 12:25:38,917 - INFO - Saved 634 posts, 8070 comments
+2026-05-21 12:25:41,461 - INFO - Scraping #vapecommunity ...
+2026-05-21 12:29:38,763 - INFO - Fetched 80 post items from default dataset
+2026-05-21 12:34:53,690 - INFO - Collected 80 posts, 800 comments from #vapecommunity
+2026-05-21 12:34:53,865 - INFO - Saved 696 posts, 8870 comments
+2026-05-21 12:34:57,286 - INFO - Scraping #vapetok ...
+2026-05-21 12:39:20,776 - INFO - Fetched 80 post items from default dataset
+2026-05-21 12:44:20,645 - INFO - Collected 80 posts, 800 comments from #vapetok
+2026-05-21 12:44:20,810 - INFO - Saved 739 posts, 9670 comments
+2026-05-21 12:44:23,040 - INFO - Scraping #vapersoftiktok ...
+2026-05-21 12:48:43,371 - INFO - Fetched 80 post items from default dataset
+2026-05-21 12:53:25,484 - INFO - Collected 80 posts, 800 comments from #vapersoftiktok
+2026-05-21 12:53:25,639 - INFO - Saved 779 posts, 10470 comments
+2026-05-21 12:53:29,106 - INFO - Scraping #vapelife ...
+2026-05-21 12:55:47,572 - INFO - Fetched 40 post items from default dataset
+2026-05-21 12:57:49,043 - INFO - Collected 40 posts, 400 comments from #vapelife
+2026-05-21 12:57:49,240 - INFO - Saved 804 posts, 10860 comments
+2026-05-21 12:57:53,068 - INFO - Scraping #vapedaily ...
+2026-05-21 12:57:54,375 - WARNING - Token 8 exhausted: Monthly usage hard limit exceeded
+2026-05-21 12:57:54,381 - INFO - Switched to token 9/15
+2026-05-21 13:01:52,517 - INFO - Fetched 80 post items from default dataset
+2026-05-21 13:06:11,066 - INFO - Collected 80 posts, 800 comments from #vapedaily
+2026-05-21 13:06:11,264 - INFO - Saved 861 posts, 11660 comments
+2026-05-21 13:06:15,145 - INFO - Scraping #vapeworld ...
+2026-05-21 13:10:31,495 - INFO - Fetched 80 post items from default dataset
+2026-05-21 13:15:02,029 - INFO - Collected 80 posts, 800 comments from #vapeworld
+2026-05-21 13:15:02,289 - INFO - Saved 918 posts, 12460 comments
+2026-05-21 13:15:05,204 - INFO - Scraping #vapegang ...
+2026-05-21 13:19:21,048 - INFO - Fetched 80 post items from default dataset
+2026-05-21 13:24:03,075 - INFO - Collected 80 posts, 800 comments from #vapegang
+2026-05-21 13:24:03,285 - INFO - Saved 959 posts, 13260 comments
+2026-05-21 13:24:05,437 - INFO - Scraping #vapefam ...
+2026-05-21 13:28:49,922 - INFO - Fetched 80 post items from default dataset
+2026-05-21 13:32:55,607 - INFO - Collected 80 posts, 800 comments from #vapefam
+2026-05-21 13:32:55,934 - INFO - Saved 999 posts, 14060 comments
+2026-05-21 13:32:59,918 - INFO - Scraping #vapeculture ...
+2026-05-21 13:36:56,398 - INFO - Fetched 63 post items from default dataset
+2026-05-21 13:40:50,097 - INFO - Collected 63 posts, 630 comments from #vapeculture
+2026-05-21 13:40:50,241 - INFO - Saved 1046 posts, 14690 comments
+2026-05-21 13:40:52,300 - INFO - Scraping #vapemod ...
+2026-05-21 13:41:01,616 - WARNING - Token 9 exhausted: Monthly usage hard limit exceeded
+2026-05-21 13:41:01,625 - INFO - Switched to token 10/15
+2026-05-21 13:45:57,339 - INFO - Fetched 78 post items from default dataset
+2026-05-21 13:51:38,496 - INFO - Collected 78 posts, 780 comments from #vapemod
+2026-05-21 13:51:38,657 - INFO - Saved 1090 posts, 15432 comments
+2026-05-21 13:51:41,791 - INFO - Scraping #vapetricks ...
+2026-05-21 13:53:50,404 - INFO - Fetched 19 post items from default dataset
+2026-05-21 13:54:36,803 - INFO - Collected 19 posts, 190 comments from #vapetricks
+2026-05-21 13:54:36,952 - INFO - Saved 1100 posts, 15622 comments
+2026-05-21 13:54:39,220 - INFO - Scraping #cloudchasing ...
+2026-05-21 13:59:40,242 - INFO - Fetched 80 post items from default dataset
+2026-05-21 14:04:00,977 - INFO - Collected 80 posts, 800 comments from #cloudchasing
+2026-05-21 14:04:01,143 - INFO - Saved 1180 posts, 16422 comments
+2026-05-21 14:04:04,423 - INFO - Scraping #juul ...
+2026-05-21 14:08:57,551 - INFO - Fetched 80 post items from default dataset
+2026-05-21 14:13:53,774 - INFO - Collected 80 posts, 800 comments from #juul
+2026-05-21 14:13:54,025 - INFO - Saved 1258 posts, 17222 comments
+2026-05-21 14:13:57,943 - INFO - Scraping #juulpod ...
+2026-05-21 14:19:29,569 - INFO - Fetched 80 post items from default dataset
+2026-05-21 14:23:46,846 - INFO - Collected 80 posts, 800 comments from #juulpod
+2026-05-21 14:23:47,103 - INFO - Saved 1324 posts, 18022 comments
+2026-05-21 14:23:49,415 - INFO - Scraping #disposablevape ...
+2026-05-21 14:24:01,913 - INFO - Fetched 1 post items from default dataset
+2026-05-21 14:24:01,924 - INFO - Collected 1 posts, 0 comments from #disposablevape
+2026-05-21 14:24:02,227 - INFO - Saved 1324 posts, 18022 comments
+2026-05-21 14:24:06,158 - INFO - Scraping #elfbar ...
+2026-05-21 14:27:48,935 - INFO - Fetched 60 post items from default dataset
+2026-05-21 14:30:44,612 - WARNING - Failed to fetch comments for video 7631025950565649678: HTTPSConnectionPool(host='api.apify.com', port=443): Read timed out.
+2026-05-21 14:32:09,044 - INFO - Collected 60 posts, 590 comments from #elfbar
+2026-05-21 14:32:09,285 - INFO - Saved 1380 posts, 18612 comments
+2026-05-21 14:32:11,701 - INFO - Scraping #elfbarvape ...
+2026-05-21 14:32:22,160 - WARNING - Token 10 exhausted: Monthly usage hard limit exceeded
+2026-05-21 14:32:22,170 - INFO - Switched to token 11/15
+2026-05-21 14:37:39,003 - INFO - Fetched 80 post items from default dataset
+2026-05-21 14:41:21,094 - INFO - Collected 80 posts, 800 comments from #elfbarvape
+2026-05-21 14:41:21,516 - INFO - Saved 1423 posts, 19412 comments
+2026-05-21 14:41:24,905 - INFO - Scraping #geekbar ...
+2026-05-21 14:46:13,992 - INFO - Fetched 80 post items from default dataset
+2026-05-21 14:50:08,147 - INFO - Collected 80 posts, 800 comments from #geekbar
+2026-05-21 14:50:08,582 - INFO - Saved 1499 posts, 20212 comments
+2026-05-21 14:50:11,394 - INFO - Scraping #hydevape ...
+2026-05-21 14:54:29,263 - INFO - Fetched 80 post items from default dataset
+2026-05-21 14:58:34,674 - INFO - Collected 80 posts, 800 comments from #hydevape
+2026-05-21 14:58:34,896 - INFO - Saved 1557 posts, 21012 comments
+2026-05-21 14:58:38,608 - INFO - Scraping #lostmary ...
+2026-05-21 15:03:27,861 - INFO - Fetched 80 post items from default dataset
+2026-05-21 15:06:43,875 - INFO - Collected 80 posts, 800 comments from #lostmary
+2026-05-21 15:06:44,096 - INFO - Saved 1636 posts, 21812 comments
+2026-05-21 15:06:47,348 - INFO - Scraping #nicotine ...
+2026-05-21 15:09:53,548 - INFO - Fetched 53 post items from default dataset
+2026-05-21 15:12:00,778 - INFO - Collected 53 posts, 530 comments from #nicotine
+2026-05-21 15:12:01,009 - INFO - Saved 1677 posts, 22342 comments
+2026-05-21 15:12:03,945 - INFO - Scraping #nicotineaddiction ...
+2026-05-21 15:12:04,976 - WARNING - Token 11 exhausted: By launching this job you will exceed your remaining usage of $0.034496.  Please consider upgrading to a paid plan at https://console.apify.com/billing/subscription
+2026-05-21 15:12:04,981 - INFO - Switched to token 12/15
+2026-05-21 15:16:32,791 - INFO - Fetched 80 post items from default dataset
+2026-05-21 15:20:42,691 - INFO - Collected 80 posts, 800 comments from #nicotineaddiction
+2026-05-21 15:20:42,939 - INFO - Saved 1748 posts, 23142 comments
+2026-05-21 15:20:45,089 - INFO - Scraping #nicotinesalt ...
+2026-05-21 15:25:32,093 - INFO - Fetched 80 post items from default dataset
+2026-05-21 15:29:06,765 - INFO - Collected 80 posts, 800 comments from #nicotinesalt
+2026-05-21 15:29:07,058 - INFO - Saved 1815 posts, 23942 comments
+2026-05-21 15:29:09,828 - INFO - Scraping #saltnic ...
+2026-05-21 15:34:44,849 - INFO - Fetched 80 post items from default dataset
+2026-05-21 15:38:04,763 - INFO - Collected 80 posts, 800 comments from #saltnic
+2026-05-21 15:38:05,024 - INFO - Saved 1870 posts, 24742 comments
+2026-05-21 15:38:08,940 - INFO - Scraping #podvape ...
+2026-05-21 15:38:20,581 - INFO - Fetched 1 post items from default dataset
+2026-05-21 15:38:20,583 - INFO - Collected 1 posts, 0 comments from #podvape
+2026-05-21 15:38:20,835 - INFO - Saved 1870 posts, 24742 comments
+2026-05-21 15:38:23,242 - INFO - Scraping #antivaping ...
+2026-05-21 15:42:35,577 - INFO - Fetched 80 post items from default dataset
+2026-05-21 15:46:18,589 - INFO - Collected 80 posts, 800 comments from #antivaping
+2026-05-21 15:46:18,833 - INFO - Saved 1931 posts, 25542 comments
+2026-05-21 15:46:22,658 - INFO - Scraping #vapingkills ...
+2026-05-21 15:49:35,297 - INFO - Fetched 51 post items from default dataset
+2026-05-21 15:51:45,003 - INFO - Collected 51 posts, 510 comments from #vapingkills
+2026-05-21 15:51:45,269 - INFO - Saved 1967 posts, 26052 comments
+2026-05-21 15:51:48,727 - INFO - Scraping #novaping ...
+2026-05-21 15:51:49,709 - WARNING - Token 12 exhausted: Monthly usage hard limit exceeded
+2026-05-21 15:51:49,716 - INFO - Switched to token 13/15
+2026-05-21 15:56:47,973 - INFO - Fetched 80 post items from default dataset
+2026-05-21 16:00:40,116 - INFO - Collected 80 posts, 800 comments from #novaping
+2026-05-21 16:00:40,406 - INFO - Saved 2034 posts, 26852 comments
+2026-05-21 16:00:43,349 - INFO - Scraping #quitvaping ...
+2026-05-21 16:06:21,849 - INFO - Fetched 80 post items from default dataset
+2026-05-21 16:10:33,065 - INFO - Collected 80 posts, 800 comments from #quitvaping
+2026-05-21 16:10:33,330 - INFO - Saved 2093 posts, 27652 comments
+2026-05-21 16:10:36,581 - INFO - Scraping #stopvaping ...
+2026-05-21 16:15:00,738 - INFO - Fetched 80 post items from default dataset
+2026-05-21 16:19:01,104 - INFO - Collected 80 posts, 800 comments from #stopvaping
+2026-05-21 16:19:01,381 - INFO - Saved 2130 posts, 28452 comments
+2026-05-21 16:19:05,337 - INFO - Scraping #vapingawareness ...
+2026-05-21 16:23:05,069 - INFO - Fetched 80 post items from default dataset
+2026-05-21 16:27:18,022 - INFO - Collected 80 posts, 800 comments from #vapingawareness
+2026-05-21 16:27:18,451 - INFO - Saved 2160 posts, 29252 comments
+2026-05-21 16:27:21,031 - INFO - Scraping #vapingdangers ...
+2026-05-21 16:27:22,018 - WARNING - Token 13 exhausted: By launching this job you will exceed your remaining usage of $0.487297.  Please consider upgrading to a paid plan at https://console.apify.com/billing/subscription
+2026-05-21 16:27:22,023 - INFO - Switched to token 14/15
+2026-05-21 16:32:26,632 - INFO - Fetched 80 post items from default dataset
+2026-05-21 16:36:42,748 - INFO - Collected 80 posts, 800 comments from #vapingdangers
+2026-05-21 16:36:43,299 - INFO - Saved 2192 posts, 30052 comments
+2026-05-21 16:36:46,544 - INFO - Scraping #vapingharms ...
+2026-05-21 16:41:55,072 - INFO - Fetched 80 post items from default dataset
+2026-05-21 16:45:59,755 - INFO - Collected 80 posts, 800 comments from #vapingharms
+2026-05-21 16:46:00,032 - INFO - Saved 2218 posts, 30852 comments
+2026-05-21 16:46:03,749 - INFO - Scraping #quitsmoking ...
+2026-05-21 16:50:45,566 - INFO - Fetched 80 post items from default dataset
+2026-05-21 16:54:42,417 - INFO - Collected 80 posts, 800 comments from #quitsmoking
+2026-05-21 16:54:42,703 - INFO - Saved 2284 posts, 31652 comments
+2026-05-21 16:54:45,747 - INFO - Scraping #smokefree ...
+2026-05-21 17:00:35,374 - INFO - Fetched 80 post items from default dataset
+2026-05-21 17:03:45,502 - INFO - Collected 80 posts, 800 comments from #smokefree
+2026-05-21 17:03:45,805 - INFO - Saved 2358 posts, 32452 comments
+2026-05-21 17:03:49,279 - INFO - Scraping #tobaccofree ...
+2026-05-21 17:07:25,003 - INFO - Fetched 62 post items from default dataset
+2026-05-21 17:09:35,079 - INFO - Collected 62 posts, 620 comments from #tobaccofree
+2026-05-21 17:09:35,415 - INFO - Saved 2413 posts, 33072 comments
+2026-05-21 17:09:38,648 - INFO - Scraping #lunghealth ...
+2026-05-21 17:09:39,403 - WARNING - Token 14 exhausted: By launching this job you will exceed your remaining usage of $0.369917.  Please consider upgrading to a paid plan at https://console.apify.com/billing/subscription
+2026-05-21 17:09:39,407 - INFO - Switched to token 15/15
+2026-05-21 17:14:32,421 - INFO - Fetched 80 post items from default dataset
+2026-05-21 17:18:06,893 - INFO - Collected 80 posts, 800 comments from #lunghealth
+2026-05-21 17:18:07,219 - INFO - Saved 2487 posts, 33872 comments
+2026-05-21 17:18:10,332 - INFO - Scraping #teenhealth ...
+2026-05-21 17:23:01,622 - INFO - Fetched 80 post items from default dataset
+2026-05-21 17:26:11,243 - INFO - Collected 80 posts, 800 comments from #teenhealth
+2026-05-21 17:26:11,559 - INFO - Saved 2566 posts, 34672 comments
+2026-05-21 17:26:14,233 - INFO - Scraping #youthhealth ...
+2026-05-21 17:30:52,818 - INFO - Fetched 80 post items from default dataset
+2026-05-21 17:33:19,461 - INFO - Collected 80 posts, 800 comments from #youthhealth
+2026-05-21 17:33:19,785 - INFO - Saved 2642 posts, 35472 comments
+2026-05-21 17:33:22,474 - INFO - Scraping #drugawareness ...
+2026-05-21 17:38:53,278 - INFO - Fetched 80 post items from default dataset
+2026-05-21 17:42:32,310 - INFO - Collected 80 posts, 800 comments from #drugawareness
+2026-05-21 17:42:32,690 - INFO - Saved 2718 posts, 36272 comments
+2026-05-21 17:42:34,700 - INFO - Scraping #substanceabuse ...
+2026-05-21 17:47:37,648 - INFO - Fetched 80 post items from default dataset
+2026-05-21 17:51:00,010 - INFO - Collected 80 posts, 800 comments from #substanceabuse
+2026-05-21 17:51:00,391 - INFO - Saved 2792 posts, 37072 comments
+2026-05-21 17:51:02,836 - INFO - Scraping #addictionrecovery ...
+2026-05-21 17:51:04,257 - WARNING - Token 15 exhausted: By launching this job you will exceed your remaining usage of $0.338654.  Please consider upgrading to a paid plan at https://console.apify.com/billing/subscription
+2026-05-21 17:51:04,258 - ERROR - Error scraping #addictionrecovery: All 15 tokens exhausted! Total spent: $75
+2026-05-21 17:51:07,715 - INFO - Scraping #vapingfacts ...
+2026-05-21 17:51:07,717 - ERROR - Error scraping #vapingfacts: All tokens exhausted during rotation!
+2026-05-21 17:51:09,997 - INFO - Scraping #vapingmyths ...
+2026-05-21 17:51:09,998 - ERROR - Error scraping #vapingmyths: All tokens exhausted during rotation!
+2026-05-21 17:51:13,076 - INFO - Scraping #isvapingsafe ...
+2026-05-21 17:51:13,077 - ERROR - Error scraping #isvapingsafe: All tokens exhausted during rotation!
+2026-05-21 17:51:16,879 - INFO - Scraping #vapingsideeffects ...
+2026-05-21 17:51:16,880 - ERROR - Error scraping #vapingsideeffects: All tokens exhausted during rotation!
+2026-05-21 17:51:19,300 - INFO - Scraping #vapingresearch ...
+2026-05-21 17:51:19,301 - ERROR - Error scraping #vapingresearch: All tokens exhausted during rotation!
+2026-05-21 17:51:19,337 - INFO - Run 1  Complete!

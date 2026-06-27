@@ -1,0 +1,27 @@
+2026-05-20 16:04:12,098 - INFO - TikTok Run 0 - Test Collection Started
+2026-05-20 16:04:12,100 - INFO - Scraping #teenvaping ...
+2026-05-20 16:04:14,095 - WARNING - Token 1 exhausted: Monthly usage hard limit exceeded
+2026-05-20 16:04:14,099 - INFO - Switched to token 2/15
+2026-05-20 16:04:15,769 - WARNING - Token 2 exhausted: Monthly usage hard limit exceeded
+2026-05-20 16:04:15,772 - INFO - Switched to token 3/15
+2026-05-20 16:04:17,144 - WARNING - Token 3 exhausted: Monthly usage hard limit exceeded
+2026-05-20 16:04:17,146 - INFO - Switched to token 4/15
+2026-05-20 16:04:18,621 - WARNING - Token 4 exhausted: Monthly usage hard limit exceeded
+2026-05-20 16:04:18,623 - INFO - Switched to token 5/15
+2026-05-20 16:11:16,112 - INFO - Fetched 100 post items from default dataset
+2026-05-20 16:17:22,343 - INFO - Collected 100 posts, 1000 comments from #teenvaping
+2026-05-20 16:17:22,345 - INFO - Scraping #vaping ...
+2026-05-20 16:23:14,059 - INFO - Fetched 100 post items from default dataset
+2026-05-20 16:29:37,946 - INFO - Collected 100 posts, 1000 comments from #vaping
+2026-05-20 16:29:37,950 - INFO - Scraping #quitvaping ...
+2026-05-20 16:35:27,378 - INFO - Fetched 100 post items from default dataset
+2026-05-20 16:41:38,812 - INFO - Collected 100 posts, 1000 comments from #quitvaping
+2026-05-20 16:41:38,819 - INFO - Scraping #vapingawareness ...
+2026-05-20 16:44:52,901 - INFO - Fetched 36 post items from default dataset
+2026-05-20 16:46:29,096 - INFO - Collected 36 posts, 360 comments from #vapingawareness
+2026-05-20 16:46:29,104 - INFO - Scraping #nicotineaddiction ...
+2026-05-20 16:46:30,090 - WARNING - Token 5 exhausted: Monthly usage hard limit exceeded
+2026-05-20 16:46:30,094 - INFO - Switched to token 6/15
+2026-05-20 16:52:19,830 - INFO - Fetched 100 post items from default dataset
+2026-05-20 16:59:35,753 - INFO - Collected 100 posts, 1000 comments from #nicotineaddiction
+2026-05-20 16:59:35,958 - INFO - Run 0 complete!
